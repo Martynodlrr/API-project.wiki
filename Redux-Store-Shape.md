@@ -1,6 +1,6 @@
-...
+---
 js
-...
+---
 store = {
   session: {},
   spots: {
