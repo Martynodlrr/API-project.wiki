@@ -14,6 +14,9 @@ store = {
         ownerData,
       },
     },
+    userSpots: {
+      userSpotsData,
+    },
   },
   reviews: {
     // When on a single spot, use the spot slice.
